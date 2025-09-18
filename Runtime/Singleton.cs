@@ -1,34 +1,38 @@
-using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
-
-public class Singleton<T> : MonoBehaviour where T : Component
+namespace Shakti.Core
 {
-    private static T instance;
-    public static T Instance
+    using System.Collections;
+    using System.Collections.Generic;
+    using UnityEngine;
+
+    public class Singleton<T> : MonoBehaviour where T : Component
     {
-        get
+        private static T instance;
+        public static T Instance
         {
-            if(instance == null)
+            get
             {
-                instance=FindObjectOfType<T>();
+                if (instance == null)
+                {
+                    instance = FindObjectOfType<T>();
+                }
+                return instance;
             }
-            return instance;
+        }
+
+        protected void Awake()
+        {
+            if (instance == null)
+            {
+                instance = this as T;
+            }
+            else
+            {
+                if (instance != this)
+                {
+                    Destroy(this);
+                }
+            }
         }
     }
 
-    protected void Awake()
-    {
-        if (instance == null)
-        {
-            instance = this as T;
-        }
-        else
-        {
-            if (instance != this)
-            {
-                Destroy(this);
-            }
-        }
-    }
 }

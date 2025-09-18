@@ -1,3 +1,7 @@
-using UnityEngine;
+namespace Shakti.Core.EventBus
+{
+    using UnityEngine;
 
-public interface IEvent { }
+    public interface IEvent { }
+
+}
