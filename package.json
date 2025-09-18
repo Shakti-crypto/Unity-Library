@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "displayName": "Shakti's Core Library",
   "description": "Reusable scripts for Unity projects",
+  "unity": "2021.3",
   "author": {
     "name": "Shakti Singh",
     "email": "shaktisingh12221@email.com"
