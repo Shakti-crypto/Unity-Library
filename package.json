@@ -1,0 +1,10 @@
+{
+  "name": "com.shakti.core",
+  "version": "1.0.0",
+  "displayName": "Shakti's Core Library",
+  "description": "Reusable scripts for Unity projects",
+  "author": {
+    "name": "Shakti Singh",
+    "email": "shaktisingh12221@email.com"
+  }
+}
